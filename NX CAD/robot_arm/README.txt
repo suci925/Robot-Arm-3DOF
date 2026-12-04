@@ -1,4 +1,4 @@
-﻿3-DOF 桌面机械臂 · NX 2406 完整 CAD 套件
+3-DOF 桌面机械臂 · NX 2406 完整 CAD 套件
 路径：D:\Robot-Arm-3DOF\NX CAD\robot_arm
 单位：mm。原始文件已备份到 ..\robot_arm_backup_20261204_1930。
 
@@ -9,6 +9,7 @@
 03_Arm\J1_Rotating_Platform.prt / J2_Servo_Mount.prt / J2_Bracket.prt / Upper_Arm.prt / J3_Bracket.prt / Forearm.prt
 04_Gripper\Gripper_Base.prt / Left_Finger.prt / Right_Finger.prt
 05_Assembly\Robot_Arm_Assembly.prt
+05_Assembly\Robot_Arm_Assembly_Final.prt（本次新建的完整装配文件）
 
 运动链
 J1：绕 Z 旋转（0,0），SG90 竖装，舵盘带动平台
