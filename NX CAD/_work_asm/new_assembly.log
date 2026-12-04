@@ -1,0 +1,39 @@
+BASE loaded
+J1_BRACKET loaded
+SG90_J1 loaded
+HORN_J1 loaded
+PLATFORM loaded
+J2_MOUNT loaded
+SG90_J2 loaded
+HORN_J2 loaded
+J2_BRACKET loaded
+UPPER_ARM loaded
+J3_BRACKET loaded
+SG90_J3 loaded
+HORN_J3 loaded
+FOREARM loaded
+GRIPPER_BASE loaded
+LEFT_FINGER loaded
+RIGHT_FINGER loaded
+SG90_J4 loaded
+HORN_J4 loaded
+saved children=19
+  SG90_Horn origin=[187.0, 62.0, 80.0]
+  SG90 origin=[181.6, 62.0, 52.9]
+  Right_Finger origin=[0.0, 0.0, 0.0]
+  Left_Finger origin=[0.0, 0.0, 0.0]
+  Gripper_Base origin=[0.0, 0.0, 0.0]
+  Forearm origin=[80.0, 0.0, 70.0]
+  SG90_Horn origin=[80.0, 54.4, 70.0]
+  SG90 origin=[74.6, 27.3, 70.0]
+  J3_Bracket origin=[80.0, 0.0, 70.0]
+  Upper_Arm origin=[0.0, 0.0, 70.0]
+  J2_Bracket origin=[0.0, 0.0, 70.0]
+  SG90_Horn origin=[0.0, 4.4, 70.0]
+  SG90 origin=[-5.4, -22.7, 70.0]
+  J2_Servo_Mount origin=[0.0, 0.0, 41.3]
+  J1_Rotating_Platform origin=[0.0, 0.0, 36.3]
+  SG90_Horn origin=[0.0, 0.0, 32.1]
+  SG90 origin=[-5.4, 0.0, 5.0]
+  J1_Servo_Bracket origin=[0.0, 0.0, 5.0]
+  Base_Plate origin=[0.0, 0.0, 0.0]
